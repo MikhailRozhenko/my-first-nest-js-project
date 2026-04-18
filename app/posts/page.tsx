@@ -8,7 +8,7 @@ export default async function Posts() {
     <div>
       <h1>Posts page</h1>
       <ul>
-        {data.posts.map((post) => {
+        {data.posts.map((post: any) => {
           return (
             <li key={post.id}>
               <Link href={`/posts/${post.id}`}>{post.title}</Link>
